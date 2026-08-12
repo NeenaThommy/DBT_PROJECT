@@ -1,0 +1,6 @@
+
+version: 2
+
+models:
+    - name: jinja
+      description: "A starter dbt model"
